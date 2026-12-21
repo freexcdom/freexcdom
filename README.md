@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://luoshi.cc"><img src="https://img.shields.io/badge/Homepage-luoshi.cc-C83E2B?style=flat-square&amp;labelColor=1C1917" alt="Homepage" /></a>
-  <a href="https://luoshi.cc/yoyo-studio/"><img src="https://img.shields.io/badge/Yoyo_Studio-Open_Source_Soon-2F6F4E?style=flat-square&amp;labelColor=1C1917" alt="Yoyo Studio" /></a>
+  <a href="https://github.com/freexcdom/yoyo-studio"><img src="https://img.shields.io/badge/Yoyo_Studio-Open_Source-2F6F4E?style=flat-square&amp;labelColor=1C1917" alt="Yoyo Studio" /></a>
   <a href="https://luoshi.cc/intel/"><img src="https://img.shields.io/badge/AI_Intel-Daily_Brief-8C6A3E?style=flat-square&amp;labelColor=1C1917" alt="AI Intel" /></a>
   <a href="https://luoshi.cc/vault/"><img src="https://img.shields.io/badge/UI_%26_Motion-Vault-4A5568?style=flat-square&amp;labelColor=1C1917" alt="Vault" /></a>
 </p>
@@ -31,11 +31,11 @@ Independent builder crafting practical multi-agent workspaces and everyday AI to
 
 ---
 
-### 🚀 即将开源 · Upcoming Open Source
+### 🚀 开源项目 · Open Source
 
-#### **Yoyo Studio** — Multi-Agent AI Coding & Workflow Workspace
-> 基于真实高强度日常使用深度打磨的多模型协作工作台，目前已完成 **100+ 项** 实战改进，正在整理代码与文档准备公开发布。  
-> *A deeply customized multi-agent desktop & web workspace shaped by daily shipping — preparing for public open-source release.*
+#### **[Yoyo Studio](https://github.com/freexcdom/yoyo-studio)** — Multi-Agent AI Coding & Workflow Workspace
+> 基于真实高强度日常使用深度打磨的多模型协作工作台，已完成 **100+ 项** 实战改进，现已基于 MIT 协议正式开源。  
+> *A deeply customized multi-agent desktop & web workspace shaped by daily shipping — open-sourced under MIT.*
 
 | 核心亮点 / Highlights | 说明 / What It Solves |
 | :--- | :--- |
@@ -44,7 +44,7 @@ Independent builder crafting practical multi-agent workspaces and everyday AI to
 | **内置预览「钉图钉」指哪改哪** | 在页面上直接点位置钉图钉、写修改意见，自动截局部交 AI 精修并原地刷新验收 |
 | **快慢三车道 & 额度守卫** | 小改动单兵直出提速、大改版跨模型复检防翻车；超长对话自动沉淀摘要轻装重启 |
 
-👉 **先看详细介绍与 100+ 项更新日志**：[luoshi.cc/yoyo-studio](https://luoshi.cc/yoyo-studio/)
+👉 **GitHub 源码仓库**：[freexcdom/yoyo-studio](https://github.com/freexcdom/yoyo-studio) · **详细介绍与更新日志**：[luoshi.cc/yoyo-studio](https://luoshi.cc/yoyo-studio/)
 
 ---
 
